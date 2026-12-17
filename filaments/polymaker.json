@@ -2498,12 +2498,10 @@
             "diameters": [
                 1.75
             ],
-            "extruder_temp": 250,
             "extruder_temp_range": [
                 240,
                 260
             ],
-            "bed_temp": 65,
             "bed_temp_range": [
                 60,
                 70
