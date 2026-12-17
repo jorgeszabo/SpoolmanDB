@@ -2483,6 +2483,131 @@
                     "hex": "676B6A"
                 }
             ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "PETG",
+            "density": 1.3,
+            "weights": [
+                {
+                    "weight": 1000,
+                    "spool_weight": 140,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp_range": [
+                240,
+                260
+            ],
+            "bed_temp_range": [
+                60,
+                70
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "070908"
+                },
+                {
+                    "name": "White",
+                    "hex": "F8FAF8"
+                },
+                {
+                    "name": "Grey",
+                    "hex": "A7AEB2"
+                },
+                {
+                    "name": "Red",
+                    "hex": "C23320"
+                },
+                {
+                    "name": "Orange",
+                    "hex": "DC7C40"
+                },
+                {
+                    "name": "Blue",
+                    "hex": "1B3B99"
+                },
+                {
+                    "name": "Yellow",
+                    "hex": "FBE95C"
+                },
+                {
+                    "name": "Dark Grey",
+                    "hex": "363D40"
+                },
+                {
+                    "name": "Teal",
+                    "hex": "74CABF"
+                },
+                {
+                    "name": "Silver",
+                    "hex": "707478"
+                },
+                {
+                    "name": "Green",
+                    "hex": "38B837"
+                },
+                {
+                    "name": "Electric Blue",
+                    "hex": "3E8CE4"
+                },
+                {
+                    "name": "Purple",
+                    "hex": "6947B8"
+                },
+                {
+                    "name": "Dark Blue",
+                    "hex": "081B36"
+                },
+                {
+                    "name": "Lime",
+                    "hex": "F8FF6B"
+                },
+                {
+                    "name": "Dark Green",
+                    "hex": "223622"
+                },
+                {
+                    "name": "Magenta",
+                    "hex": "DC5D8C"
+                },
+                {
+                    "name": "Pink",
+                    "hex": "F5BEE9"
+                },
+                {
+                    "name": "Dark Purple",
+                    "hex": "352A3B"
+                },
+                {
+                    "name": "Army Brown",
+                    "hex": "1F1813"
+                },
+                {
+                    "name": "Galaxy Black",
+                    "hex": "070908",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Galaxy Dark Grey",
+                    "hex": "474648",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Galaxy Blue",
+                    "hex": "012C61",
+                    "pattern": "sparkle"
+                },
+                {
+                    "name": "Galaxy Red",
+                    "hex": "BF1A11",
+                    "pattern": "sparkle"
+                }
+            ]
         }
     ]
 }
