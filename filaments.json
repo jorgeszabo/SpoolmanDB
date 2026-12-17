@@ -164205,12 +164205,12 @@
     "color_hex": "1F1813",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164235,12 +164235,12 @@
     "color_hex": "070908",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164265,12 +164265,12 @@
     "color_hex": "1B3B99",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164295,12 +164295,12 @@
     "color_hex": "081B36",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164325,12 +164325,12 @@
     "color_hex": "223622",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164355,12 +164355,12 @@
     "color_hex": "363D40",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164385,12 +164385,12 @@
     "color_hex": "352A3B",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164415,12 +164415,12 @@
     "color_hex": "3E8CE4",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164445,12 +164445,12 @@
     "color_hex": "070908",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164475,12 +164475,12 @@
     "color_hex": "012C61",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164505,12 +164505,12 @@
     "color_hex": "474648",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164535,12 +164535,12 @@
     "color_hex": "BF1A11",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164565,12 +164565,12 @@
     "color_hex": "38B837",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164595,12 +164595,12 @@
     "color_hex": "A7AEB2",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164625,12 +164625,12 @@
     "color_hex": "F8FF6B",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164655,12 +164655,12 @@
     "color_hex": "DC5D8C",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164685,12 +164685,12 @@
     "color_hex": "DC7C40",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -164715,12 +164715,12 @@
     "color_hex": "F5BEE9",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -168645,12 +168645,12 @@
     "color_hex": "6947B8",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -168675,12 +168675,12 @@
     "color_hex": "C23320",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -168705,12 +168705,12 @@
     "color_hex": "707478",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -168735,12 +168735,12 @@
     "color_hex": "74CABF",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -168765,12 +168765,12 @@
     "color_hex": "F8FAF8",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
@@ -168795,12 +168795,12 @@
     "color_hex": "FBE95C",
     "color_hexes": null,
     "transmission_distance": null,
-    "extruder_temp": 250,
+    "extruder_temp": null,
     "extruder_temp_range": [
       240,
       260
     ],
-    "bed_temp": 65,
+    "bed_temp": null,
     "bed_temp_range": [
       60,
       70
